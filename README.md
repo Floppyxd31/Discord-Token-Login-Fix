@@ -18,12 +18,7 @@ The original plugin stopped working after a recent Discord update and everyone s
 ## Features
 
 - Adds a **Token Login** button next to the mic / deafen buttons in your account panel
-- Log in to any account with its token
-- Saved token list — right-click the button to open it
-- Click a saved account to log in instantly, `x` to delete it
-- Account usernames are fetched automatically
 
----
 
 ## Requirements
 
